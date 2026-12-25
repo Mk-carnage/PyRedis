@@ -146,6 +146,3 @@ records + expiry     appendonly.aof
 - Docker deployment.
 - Tauri desktop application.
 
-## License
-
-MIT. See [LICENSE](LICENSE).
